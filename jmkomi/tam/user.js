@@ -8,6 +8,7 @@
 // @match        *://18comic.vip/*
 // @match        *://jmcomic-zzz.one/*
 // @match        *://comic18j-moco.work/*
+// @match        *://comic18j-toto.com/*
 // @icon         https://raw.githubusercontent.com/jianh-ai/userjs/main/jmkomi/tam/icon.png
 // @grant        GM_addStyle
 // @run-at       document-start
